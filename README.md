@@ -65,6 +65,18 @@ npm run dev
 
 Open http://localhost:5173 — ingest text/images/tables, query, view hits by modality.
 
+## 📦 Example
+
+A minimal runnable example is in the `example/` folder:
+
+```bash
+cd example
+pip install -r requirements.txt
+python example.py
+```
+
+It stores text and image descriptions in one vector store (full multi-modal uses CLIP for images).
+
 ## 📖 What You'll Learn
 
 1. How CLIP maps text and images into the same embedding space
